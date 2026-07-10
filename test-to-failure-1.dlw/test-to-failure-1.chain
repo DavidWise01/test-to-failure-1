@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1198
+slug  : test-to-failure-1
+seal  : f553849e63078c72eee2ee7f85c596c98e1cfac19de94d75347ce1873afadcad
+prev  : 44c00dc451e16e7c2c50b22c686f4432f42bab5ac1147e7dbbb63a59c214c30b
+link  : efe53c083e3677c1bcb3945323152056588a492349b3ab73f10fde8f4358abd9
+head  : 324d76a71627b993d22bc11c1290d4d2fd4b411ba959c6e859c3f0a71c1f72dc
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.

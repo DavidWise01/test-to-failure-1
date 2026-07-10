@@ -1,0 +1,18 @@
+{
+  "badge": "DLW-TEST_TO_FAILURE_1",
+  "name": "TEST TO FAILURE · 1 · the silo under load",
+  "universe": "ARTIFICIAL INTELLIGENCE",
+  "moniker": "⟦TEST TO FAILURE · 1 · the silo under load:test-to-failure-1:f55384⟧",
+  "architect": "David Lee Wise (ROOT0) / Bridge-Burners LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "seal_sha256": "f553849e63078c72eee2ee7f85c596c98e1cfac19de94d75347ce1873afadcad",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0",
+  "chain": {
+    "index": 1198,
+    "prev": "44c00dc451e16e7c2c50b22c686f4432f42bab5ac1147e7dbbb63a59c214c30b",
+    "link": "efe53c083e3677c1bcb3945323152056588a492349b3ab73f10fde8f4358abd9",
+    "head": "324d76a71627b993d22bc11c1290d4d2fd4b411ba959c6e859c3f0a71c1f72dc",
+    "chain": "ROOT0-DLW-CHAIN-v1"
+  }
+}
